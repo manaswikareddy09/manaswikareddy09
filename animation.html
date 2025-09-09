@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css animation examples</title>
+    <style>
+        body{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height:200vh;
+            background-color: blue;
+
+        }
+        .ball{
+            width: 70px;
+            height: 70px;
+            background-color: aqua;
+            border-radius: 100%;
+            position:relative;
+            animation:bonus 3s infinite ease-in-out;
+
+        }
+        @keyframes bounce{
+            0%,
+            100%
+            {
+                transform: translateY(0);
+            }
+            50%
+            {
+              transform:translateY(-200px);  
+            }
+
+        }     
+    </style>
+</head>
+<body>
+    <div class="ball"></div>
+</body>
+</html>
